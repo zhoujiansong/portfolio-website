@@ -1,0 +1,13 @@
+:root{
+  --bg:#fff;
+  --text:#222;
+}
+.dark{
+  --bg:#1a1a1a;
+  --text:#eee;
+}
+body{
+  background:var(--bg);
+  color:var(--text);
+  transition: 0.3s;
+}
